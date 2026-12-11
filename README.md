@@ -1,3 +1,5 @@
+> **Archived.** This repository is the original CraftRail framework and template, kept read-only for reference. CraftRail continues at [KshitijV97/craft-rail](https://github.com/KshitijV97/craft-rail) as a deterministic verification gate for AI coding agents.
+
 # CraftRail
 
 **Guardrails for agent-driven development.**
