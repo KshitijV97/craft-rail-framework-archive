@@ -31,7 +31,7 @@ CraftRail is an agent-neutral engineering framework. The framework owns the engi
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues for `kshitijv97/craft-rail` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues for `KshitijV97/craft-rail-framework-archive` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

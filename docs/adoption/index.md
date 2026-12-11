@@ -6,7 +6,7 @@ This section is for developers and teams using CraftRail in a software project. 
 
 | Your situation | Start here |
 |---|---|
-| New project using GitHub | Create from the [CraftRail GitHub template](https://github.com/kshitijv97/craft-rail), then follow [GitHub template usage](../framework/github-template-usage.md) |
+| New project using GitHub | Create from the [CraftRail GitHub template](https://github.com/KshitijV97/craft-rail-framework-archive), then follow [GitHub template usage](../framework/github-template-usage.md) |
 | Existing repository | Follow [incremental adoption](../framework/adoption-existing-project.md) |
 | First feature | Read the [quickstart](../framework/quickstart.md), then create a feature from the supplied templates |
 | New to requirements and traceability | Begin with [concepts and identifiers](../framework/concepts.md) and [requirements writing](../framework/requirements-writing-guide.md) |

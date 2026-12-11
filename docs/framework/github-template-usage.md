@@ -1,6 +1,6 @@
 # Use CraftRail as a GitHub template
 
-GitHub template mode is enabled for [`kshitijv97/craft-rail`](https://github.com/kshitijv97/craft-rail). Open the repository and choose **Use this template** → **Create a new repository**. This copies the starter files into a new repository without retaining the upstream repository's commit history. A clone or fork is a different choice: use those when you want history or a continuing relationship with the upstream project.
+GitHub template mode is enabled for [`KshitijV97/craft-rail-framework-archive`](https://github.com/KshitijV97/craft-rail-framework-archive). Open the repository and choose **Use this template** → **Create a new repository**. This copies the starter files into a new repository without retaining the upstream repository's commit history. A clone or fork is a different choice: use those when you want history or a continuing relationship with the upstream project.
 
 In the new repository, update project brief, principles, stakeholders, glossary, requirements, architecture, and contract examples. Remove irrelevant starter content, keep or revise the shared `AGENTS.md`, and review the license and brand decisions. Create a first feature with `python3 scripts/new_feature.py "Feature title"`. Run the validator and unit tests, then commit the customized baseline. See [quickstart](quickstart.md).
 

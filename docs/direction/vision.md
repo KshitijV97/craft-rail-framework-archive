@@ -67,11 +67,11 @@ A workflow calls CraftRail the way it calls a test runner: through the CLI's exi
 | The CLI's exit code and JSON output are the integration contract, plus one agent-neutral skill | [ADR-013](../adr/ADR-013-the-cli-output-is-the-integration-contract.md) |
 | Pull requests that change links or waivers are flagged (exit code `3`) so a factory routes only those to a human | [ADR-014](../adr/ADR-014-acceptance-changes-are-flagged-for-human-review.md) |
 
-The vocabulary behind these terms is in the repository [glossary](https://github.com/kshitijv97/craft-rail/blob/main/GLOSSARY.md). The engine's core stays standard-library-only Python; dependencies belong in optional adapters.
+The vocabulary behind these terms is in the repository [glossary](https://github.com/KshitijV97/craft-rail-framework-archive/blob/main/GLOSSARY.md). The engine's core stays standard-library-only Python; dependencies belong in optional adapters.
 
 ## The first version
 
-The first version is one command, `craftrail status`. It reads acceptance criteria and accepted links from spec files, reads a JUnit XML report, prints each criterion's status with its reason, and exits non-zero if any criterion is not verified or waived. Run in CI, it becomes the gate. Its requirements and acceptance criteria are in [feature 002](https://github.com/kshitijv97/craft-rail/blob/main/specs/002-evidence-gated-status/spec.md), which is approved. Its technical plan and the spec-file format (ADR-015) are approved, and implementation has started.
+The first version is one command, `craftrail status`. It reads acceptance criteria and accepted links from spec files, reads a JUnit XML report, prints each criterion's status with its reason, and exits non-zero if any criterion is not verified or waived. Run in CI, it becomes the gate. Its requirements and acceptance criteria are in [feature 002](https://github.com/KshitijV97/craft-rail-framework-archive/blob/main/specs/002-evidence-gated-status/spec.md), which is approved. Its technical plan and the spec-file format (ADR-015) are approved, and implementation has started.
 
 It will not do these things:
 
