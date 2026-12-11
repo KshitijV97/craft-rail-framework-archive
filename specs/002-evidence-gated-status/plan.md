@@ -151,7 +151,7 @@ flowchart LR
 - Dogfood in this repository's CI. The `quality` job runs the test suite with `--junitxml`, then `python -m craftrail status --junit reports/junit.xml`, with `--base origin/main` on pull requests.
 - The CI step fails on exit `1` or `2`. On exit `3` it passes with a warning annotation, because CraftRail has a single maintainer, so a red build for every link change would block all link work. CODEOWNERS on `specs/*/verification.md` and `specs/*/spec.md` records who must accept those changes. Branch protection remains the owner's setting.
 - Until feature 002's own criteria are linked, the step runs with `continue-on-error: true`. That is removed in the task that links them.
-- Distribution for now is `pipx install git+https://github.com/KshitijV97/craft-rail@<tag>`. Publishing to PyPI is out of scope.
+- Distribution for now is `pipx install git+https://github.com/KshitijV97/craft-rail-framework-archive@<tag>`. Publishing to PyPI is out of scope.
 
 ## Test strategy
 

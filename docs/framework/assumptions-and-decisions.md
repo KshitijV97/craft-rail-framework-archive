@@ -1,6 +1,6 @@
 # Assumptions and decisions
 
-Reviewed 2026-11-09. The repository is published at `kshitijv97/craft-rail`, GitHub template mode is enabled and verified, and the documentation is deployed on Vercel. Vercel deployment protection remains enabled.
+Reviewed 2026-11-09. The repository was published at `kshitijv97/craft-rail` and is now archived as `KshitijV97/craft-rail-framework-archive`; GitHub template mode is enabled and verified, and the documentation is deployed on Vercel. Vercel deployment protection remains enabled.
 
 | ID | Decision / assumption | Rationale and consequence | Owner action |
 |---|---|---|---|

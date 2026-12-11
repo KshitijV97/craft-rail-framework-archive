@@ -10,7 +10,7 @@ description: Keep engineering intent, architecture, implementation, and verifica
 
 <p>Keep requirements, architecture, decisions, and verification beside the code they guide. CraftRail gives people and coding agents one shared, reviewable way to move from intent to working software.</p>
 
-<p class="cr-actions"><a class="cr-button cr-button-primary" href="https://github.com/kshitijv97/craft-rail">Use the GitHub template</a> <a class="cr-button cr-button-secondary" href="adoption/">Explore the adoption guide</a></p>
+<p class="cr-actions"><a class="cr-button cr-button-primary" href="https://github.com/KshitijV97/craft-rail-framework-archive">Use the GitHub template</a> <a class="cr-button cr-button-secondary" href="adoption/">Explore the adoption guide</a></p>
 
 <p class="cr-caption">Open formats. Your repository. The coding agent is replaceable.</p>
 </div>
@@ -76,7 +76,7 @@ CraftRail helps make project context and verification easier to inspect. It does
 
 Use the starter repository, replace the illustrative project content with your own, and try the workflow on one meaningful feature. Keep the conventions that help your team and adapt the rest.
 
-<p class="cr-actions"><a class="cr-button cr-button-primary" href="https://github.com/kshitijv97/craft-rail">Get CraftRail on GitHub</a> <a class="cr-button cr-button-secondary" href="adoption/">Read the adoption docs</a> <a class="cr-text-link" href="implementation/">Explore the technical implementation →</a></p>
+<p class="cr-actions"><a class="cr-button cr-button-primary" href="https://github.com/KshitijV97/craft-rail-framework-archive">Get CraftRail on GitHub</a> <a class="cr-button cr-button-secondary" href="adoption/">Read the adoption docs</a> <a class="cr-text-link" href="implementation/">Explore the technical implementation →</a></p>
 
 ---
 

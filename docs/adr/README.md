@@ -1,6 +1,6 @@
 # CraftRail architecture decisions
 
-Decisions about the CraftRail framework itself, named `ADR-NNN-short-title.md` from the repository's [ADR template](https://github.com/kshitijv97/craft-rail/blob/main/templates/adr.md). Accepted ADRs are historical records: supersede them with a new record rather than rewriting them.
+Decisions about the CraftRail framework itself, named `ADR-NNN-short-title.md` from the repository's [ADR template](https://github.com/KshitijV97/craft-rail-framework-archive/blob/main/templates/adr.md). Accepted ADRs are historical records: supersede them with a new record rather than rewriting them.
 
 These are separate from `docs/project/decisions/`, which is starter content for projects that adopt the template.
 

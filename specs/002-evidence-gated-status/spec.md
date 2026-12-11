@@ -4,9 +4,9 @@
 - **Owner:** CraftRail project owner
 - **Created:** 2026-11-24
 - **Updated:** 2026-12-03 (approved by the owner; AC-012 added for FR-008; AC-002, AC-005, AC-006 and FR-004 clarified after TASK-002, confirmed by the owner)
-- **Related issues/PRs:** [#5](https://github.com/KshitijV97/craft-rail/pull/5) (product direction and ADR-002 to ADR-014)
+- **Related issues/PRs:** [#5](https://github.com/KshitijV97/craft-rail-framework-archive/pull/5) (product direction and ADR-002 to ADR-014)
 
-This is the product requirements document for CraftRail's first version. The product-level direction is in [`docs/direction/vision.md`](../../docs/direction/vision.md); the decisions it rests on are ADR-002 to ADR-014 in [`docs/adr/`](../../docs/adr/README.md). Feature number 001 belongs to local knowledge retrieval ([#6](https://github.com/KshitijV97/craft-rail/pull/6)).
+This is the product requirements document for CraftRail's first version. The product-level direction is in [`docs/direction/vision.md`](../../docs/direction/vision.md); the decisions it rests on are ADR-002 to ADR-014 in [`docs/adr/`](../../docs/adr/README.md). Feature number 001 belongs to local knowledge retrieval ([#6](https://github.com/KshitijV97/craft-rail-framework-archive/pull/6)).
 
 ## Context and problem
 

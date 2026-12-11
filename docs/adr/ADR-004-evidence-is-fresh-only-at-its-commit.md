@@ -3,7 +3,7 @@
 - **Status:** accepted
 - **Date:** 2026-11-17
 - **Decision owner:** CraftRail project owner
-- **Related:** [ADR-003](ADR-003-verification-status-is-computed.md), [GLOSSARY.md](https://github.com/kshitijv97/craft-rail/blob/main/GLOSSARY.md)
+- **Related:** [ADR-003](ADR-003-verification-status-is-computed.md), [GLOSSARY.md](https://github.com/KshitijV97/craft-rail-framework-archive/blob/main/GLOSSARY.md)
 
 ## Context and forces
 
