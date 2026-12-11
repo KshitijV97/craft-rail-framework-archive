@@ -1,4 +1,4 @@
-> **Archived.** This repository is the original CraftRail framework and template, kept read-only for reference. CraftRail continues at [KshitijV97/craft-rail](https://github.com/KshitijV97/craft-rail) as a deterministic verification gate for AI coding agents.
+> **Archived.** This repository is the original CraftRail framework and template, kept read-only for reference. CraftRail continues at [KshitijV97/craft-rail](https://github.com/KshitijV97/craft-rail) as a deterministic verification gate for AI coding agents. Its documentation is at [kshitijv97.github.io/craft-rail](https://kshitijv97.github.io/craft-rail/).
 
 # CraftRail
 
@@ -44,7 +44,7 @@ These are quality gates, not nine required meetings. Combine or skip steps for l
 
 ## Quickstart: start a project
 
-Create a new project from the enabled [CraftRail GitHub template](https://github.com/kshitijv97/craft-rail) using **Use this template** → **Create a new repository**, or clone it locally. Replace the illustrative project files in `docs/project/`, review the engineering principles, add project requirements and architecture, and retain or adapt `AGENTS.md`. See [GitHub template usage](docs/framework/github-template-usage.md).
+Create a new project from the [CraftRail GitHub template](https://github.com/KshitijV97/craft-rail-framework-archive) (this archived repository, still usable as a template) using **Use this template** → **Create a new repository**, or clone it locally. Replace the illustrative project files in `docs/project/`, review the engineering principles, add project requirements and architecture, and retain or adapt `AGENTS.md`. See [GitHub template usage](docs/framework/github-template-usage.md).
 
 Create a feature and validate locally:
 
@@ -89,12 +89,12 @@ CraftRail can coexist with [GitHub Spec Kit](https://github.com/github/spec-kit)
 
 ## Website and documentation
 
-Visit the [CraftRail website](https://craft-rail-docs.vercel.app) for a product overview and a clear starting point. The site keeps the detailed resources in separate sections:
+The old CraftRail website, `craft-rail-docs.vercel.app`, now redirects to the [current CraftRail documentation](https://kshitijv97.github.io/craft-rail/). That site documents the new project, not this framework.
 
-1. [Docs for adoption](https://craft-rail-docs.vercel.app/adoption/) — start a project from the template, adopt CraftRail into an existing repository, and use its engineering workflow.
-2. [Technical implementation of CraftRail](https://craft-rail-docs.vercel.app/implementation/) — understand how this repository's architecture, Python tools, quality pipeline, releases, and docs site work.
+This framework's guides remain readable as Markdown in [`docs/`](docs/):
 
-The hosted site may ask for Vercel authentication. Its Markdown source and linked guides are available in [`docs/`](docs/).
+1. [Docs for adoption](docs/adoption/index.md): start a project from the template, adopt CraftRail into an existing repository, and use its engineering workflow.
+2. [Technical implementation of CraftRail](docs/implementation/index.md): this repository's architecture, Python tools, quality pipeline, releases and docs site.
 
 ## Demo walkthrough
 
